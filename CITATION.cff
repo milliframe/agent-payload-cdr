@@ -1,0 +1,10 @@
+cff-version: "1.2.0"
+message: "If you use this software, please cite it as below."
+type: software
+title: agent-payload-cdr
+authors:
+- name: Milliframe
+license: Apache-2.0
+url: "https://milliframe.com/models/agent-payload-cdr?ref=gh_agent-payload-cdr"
+repository-code: "https://github.com/milliframe/agent-payload-cdr"
+version: "2026.12.0"
